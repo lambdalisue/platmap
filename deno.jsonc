@@ -1,0 +1,17 @@
+{
+  "name": "@lambdalisue/platmap",
+  "exports": {
+    ".": "./mod.ts",
+    "./cli": "./cli.ts"
+  },
+  "tasks": {
+    "test": "deno test -A --parallel --doc",
+    "check": "deno check **/*.ts"
+  },
+  "imports": {
+    "@core/unknownutil": "jsr:@core/unknownutil@^4.3.0",
+    "@cspotcode/outdent": "jsr:@cspotcode/outdent@^0.8.0",
+    "@std/assert": "jsr:@std/assert@^1.0.0",
+    "@std/cli": "jsr:@std/cli@^1.0.22"
+  }
+}
